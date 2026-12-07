@@ -50,10 +50,14 @@
 
 ### Toolbox
 
-```
-Languages   Python · C++ · Java · TypeScript / JavaScript · SQL · MATLAB · Bash
-ML / CV     PyTorch · TensorFlow · Hugging Face · OpenCV · scikit-learn · MuJoCo
-Robotics    Stäubli TX60 · KUKA · RoboDK · Rhino / Grasshopper
-Web         React · Next.js · Node / Express · FastAPI · Flask · MongoDB · Supabase
-Infra       Docker · Kubernetes · AWS · Git
-```
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=py,cpp,java,ts,js,mysql,matlab,bash" alt="Python, C++, Java, TypeScript, JavaScript, SQL, MATLAB, Bash" />
+
+**ML / CV**<br>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="PyTorch, TensorFlow, OpenCV, scikit-learn" />
+
+**Web**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,mongodb,supabase" alt="React, Next.js, Node.js, Express, FastAPI, Flask, MongoDB, Supabase" />
+
+**Infra**<br>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,vercel,git,linux" alt="Docker, Kubernetes, AWS, Vercel, Git, Linux" />
